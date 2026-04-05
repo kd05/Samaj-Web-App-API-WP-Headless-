@@ -1,0 +1,16 @@
+{
+  "name": "oak",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+
+
+  "scripts": {
+    "watch-less": "chokidar \"assets/css/**/*.less\" -c \"echo Compiling... && lessc assets/css/master.less assets/css/master.css\""
+  },
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
